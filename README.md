@@ -1,11 +1,11 @@
-# Hi, I'm Miffakhrul Huda 👋
+![](https://raw.githubusercontent.com/Miffuru/Miffuru/main/github_banner.svg)
 
 **Final-Year Finance Student | Aspiring Financial Data Analyst**
 
 Turning financial statements and public datasets into clear, decision-ready insights using **Excel, Power Query, Power Pivot, and Power BI (DAX)**.
 
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmiffakhrulhuda)
-[Portfolio](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%3Ftab%3Drepositories)
+[![](https://img.shields.io/badge/LinkedIn-6B21A8?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/miffakhrulhuda)
+
 
 ### About Me
 
