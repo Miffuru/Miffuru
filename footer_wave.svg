@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130" role="img" aria-label="Footer Wave — Miffakhrul Huda">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0517"/>
+      <stop offset="50%" stop-color="#180b33"/>
+      <stop offset="100%" stop-color="#310654"/>
+    </linearGradient>
+
+    <linearGradient id="wave1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#581c87" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#9333ea" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#581c87" stop-opacity="0.55"/>
+    </linearGradient>
+
+    <linearGradient id="wave2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b21a8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#c084fc" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#6b21a8" stop-opacity="0.45"/>
+    </linearGradient>
+
+    <linearGradient id="lineAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6b21a8" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#a855f7"/>
+      <stop offset="50%" stop-color="#f0abfc"/>
+      <stop offset="65%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#6b21a8" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="roundClip">
+      <rect x="0" y="0" width="900" height="130" rx="18"/>
+    </clipPath>
+
+    <style>
+      .wave-slow {
+        animation: driftLeft 12s linear infinite;
+      }
+      .wave-fast {
+        animation: driftRight 9s linear infinite;
+      }
+      @keyframes driftLeft {
+        0% { transform: translateX(0px); }
+        100% { transform: translateX(-450px); }
+      }
+      @keyframes driftRight {
+        0% { transform: translateX(-450px); }
+        100% { transform: translateX(0px); }
+      }
+      .main-text {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        fill: #ffffff;
+        letter-spacing: 0.3px;
+      }
+      .sub-text {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 11px;
+        font-weight: 600;
+        fill: #e9d5ff;
+        letter-spacing: 1px;
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#roundClip)">
+    <!-- Dark Purple Card Background -->
+    <rect x="0" y="0" width="900" height="130" fill="url(#bgGrad)"/>
+
+    <!-- Ambient Center Glow -->
+    <ellipse cx="450" cy="40" rx="280" ry="50" fill="#9333ea" opacity="0.2" filter="url(#glow)"/>
+
+    <!-- Back Wave (Loops Seamlessly) -->
+    <g class="wave-slow">
+      <path d="M0,76 C112,48 225,104 338,76 C450,48 562,104 675,76 C788,48 900,104 1012,76 C1125,48 1238,104 1350,76 L1350,140 L0,140 Z"
+            fill="url(#wave1)"/>
+    </g>
+
+    <!-- Front Wave (Loops Seamlessly Opposite Direction) -->
+    <g class="wave-fast">
+      <path d="M0,88 C112,110 225,64 338,88 C450,110 562,64 675,88 C788,110 900,64 1012,88 C1125,110 1238,64 1350,88 L1350,140 L0,140 Z"
+            fill="url(#wave2)"/>
+    </g>
+
+    <!-- Pulsing Data Node Dots -->
+    <circle cx="170" cy="54" r="3" fill="#f0abfc" filter="url(#glow)">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="730" cy="54" r="3" fill="#f0abfc" filter="url(#glow)">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="36" r="2" fill="#c084fc">
+      <animate attributeName="opacity" values="0.25;0.9;0.25" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="660" cy="36" r="2" fill="#c084fc">
+      <animate attributeName="opacity" values="0.9;0.25;0.9" dur="3.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Centered Footer Text -->
+    <text class="main-text" x="450" y="48" text-anchor="middle">Thanks for stopping by  •  Let's connect</text>
+    <text class="sub-text" x="450" y="70" text-anchor="middle">MIFFAKHRUL HUDA  |  FINANCE &amp; DATA ANALYTICS</text>
+
+    <!-- Subtle Bottom Accent Line -->
+    <rect x="80" y="127" width="740" height="3" rx="2" fill="url(#lineAccent)"/>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="0.75" y="0.75" width="898.5" height="128.5" rx="17.5" fill="none" stroke="#c084fc" stroke-opacity="0.28" stroke-width="1.5"/>
+</svg>
