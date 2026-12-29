@@ -17,9 +17,9 @@ Turning financial statements and public datasets into clear, decision-ready insi
 
 | Area | Tools & Techniques |
 | :--- | :--- |
-| **BI & Visualization** | Power BI, DAX (KPIs, Time Intelligence, Custom Ratios), Interactive Dashboards |
-| **ETL & Data Modeling** | Power Query (Cleaning, Unpivoting, Merging/Appending), Power Pivot, Star Schema |
-| **Spreadsheet & Stats** | Microsoft Excel (Financial Ratios, Modeling, Pivot Tables), Non-parametric Testing |
+| **BI & Visualization** | Power BI, DAX, Interactive Dashboards |
+| **ETL & Data Modeling** | Power Query, Power Pivot, Star Schema |
+| **Spreadsheet & Stats** | Microsoft Excel (Financial Ratios, Modeling, Pivot Tables) |
 | **Other Tools** | Git & GitHub, Python *(exploring)* |
 | **Domain Focus** | Financial Statement Analysis, Islamic Finance & Takaful, Malaysian Macro & Market Data |
 
