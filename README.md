@@ -4,8 +4,8 @@
 
 Turning financial statements and public datasets into clear, decision-ready insights using **Excel, Power Query, Power Pivot, and Power BI (DAX)**.
 
-[LinkedIn](https://www.google.com/search?q=https%3A%2F%2Fwww.linkedin.com%2Fin%2Fmiffakhrulhuda)
-[Portfolio](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%3Ftab%3Drepositories)
+[[https://img.shields.io/badge/LinkedIn-6B21A8?style=for-the-badge&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/miffakhrulhuda)
+[[https://img.shields.io/badge/Portfolio-4C1D95?style=for-the-badge&logo=github&logoColor=white]](https://github.com/Miffuru?tab=repositories)
 
 ### About Me
 
@@ -27,9 +27,9 @@ Turning financial statements and public datasets into clear, decision-ready insi
 
 | Project | Tools | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[Takaful vs. Conventional Insurance Performance (FY2024)]** | Power BI • Power Query • Excel | Comparative financial performance benchmark of Malaysian Takaful and conventional insurance operators across key financial ratios. | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Ftakaful-fy2024-analysis) |
-| **[Project 2 Name]** | Excel • Power Query • Power Pivot | *[1–2 sentence summary of the business problem and key result.]* | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Fproject-2) |
-| **[Project 3 Name — Optional]** | Python • Streamlit | *[1–2 sentence summary of your app or analysis.]* | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Fproject-3) |
+| **[Takaful vs. Conventional Insurance Performance (FY2024)]** | Power BI • Power Query • Excel | Comparative financial performance benchmark of Malaysian Takaful and conventional insurance operators across key financial ratios. | [Repo](https://github.com/Miffuru/takaful-fy2024-analysis) |
+| **[Project 2 Name]** | Excel • Power Query • Power Pivot | *[1–2 sentence summary of the business problem and key result.]* | [Repo](https://github.com/Miffuru/project-2) |
+| **[Project 3 Name — Optional]** | Python • Streamlit | *[1–2 sentence summary of your app or analysis.]* | [Repo](https://github.com/Miffuru/project-3) |
 
 ### Currently Focused On
 
@@ -37,3 +37,4 @@ Turning financial statements and public datasets into clear, decision-ready insi
 - Publishing end-to-end financial case studies using public sources (Bursa Malaysia, BNM, OpenDOSM).
 - Growing a clean, recruiter-friendly portfolio of **decision-focused dashboards**.
 
+[https://github-readme-stats.vercel.app/api?username=Miffuru&show_icons=true&title_color=A855F7&icon_color=9333EA&text_color=9CA3AF&bg_color=00000000&hide_border=true]
