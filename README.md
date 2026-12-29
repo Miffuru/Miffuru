@@ -35,3 +35,4 @@ Turning financial statements and public datasets into clear, decision-ready insi
 - Publishing end-to-end financial case studies using public sources (Bursa Malaysia, BNM, OpenDOSM).
 - Growing a clean, recruiter-friendly portfolio of **decision-focused dashboards**.
 
+![](https://raw.githubusercontent.com/Miffuru/Miffuru/main/footer_wave.svg)
