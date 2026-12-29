@@ -28,8 +28,6 @@ Turning financial statements and public datasets into clear, decision-ready insi
 | Project | Tools | Summary | Links |
 | :--- | :--- | :--- | :--- |
 | **[Takaful vs. Conventional Insurance Performance (FY2024)]** | Power BI • Power Query • Excel | Comparative financial performance benchmark of Malaysian Takaful and conventional insurance operators across key financial ratios. | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Ftakaful-fy2024-analysis) |
-| **[Project 2 Name]** | Excel • Power Query • Power Pivot | *[1–2 sentence summary of the business problem and key result.]* | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Fproject-2) |
-| **[Project 3 Name — Optional]** | Python • Streamlit | *[1–2 sentence summary of your app or analysis.]* | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Fproject-3) |
 
 ### Currently Focused On
 
