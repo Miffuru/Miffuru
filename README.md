@@ -27,7 +27,7 @@ Turning financial statements and public datasets into clear, decision-ready insi
 
 | Project | Tools | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **[Takaful vs. Conventional Insurance Performance (FY2024)]** | Power BI • Power Query • Excel | Comparative financial performance benchmark of Malaysian Takaful and conventional insurance operators across key financial ratios. | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Ftakaful-fy2024-analysis) |
+| **[Takaful vs. Conventional Insurance Performance (FY2024) In progress]** | Power BI • Power Query • Excel | Comparative financial performance benchmark of Malaysian Takaful and conventional insurance operators across key financial ratios. | [Repo](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2FMiffuru%2Ftakaful-fy2024-analysis) |
 
 ### Currently Focused On
 
