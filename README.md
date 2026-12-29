@@ -1,4 +1,4 @@
-# Hi, I'm Miffakhrul Huda 👋
+[./github_banner.svg]
 
 **Final-Year Finance Student | Aspiring Financial Data Analyst**
 
